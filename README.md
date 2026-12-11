@@ -1,6 +1,6 @@
 # PSF_Eng
-%Author - Amit Kumar Jha 
-Contains Matlab files for single pupil plane phase mask optimization for Gaussian and Sinc ASF
+%Author - Amit Kumar Jha.
+This repository contains Matlab files for single pupil plane phase mask optimization for Gaussian and Sinc ASF
 This repository contains the following files as of now - last updated ( Dec 11,2026)
 1. Annealing.m
 2. CRB.m
