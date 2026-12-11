@@ -1,1 +1,13 @@
 
+cff-version: 1.2.0
+message: "If you use this code in your research, please cite it."
+title: "PSF_Eng"
+authors:
+  - family-names: "Jha"
+    given-names: "Amit Kumar"
+version: 1.0.0
+date-released: 2026-12-11
+type: software
+license: MIT
+repository-code: "https://github.com/AmitJha074/PSF_Eng"
+
