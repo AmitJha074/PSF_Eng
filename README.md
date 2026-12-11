@@ -15,5 +15,5 @@ CRB.m is Cramer Rao Bound ( just inverse of Fisher information value).
 One has to run Annealing.m to see the optimization results which is saved in the variable x. It also has variables lb and ub which corresponds to lower and upper bound value of the phase mask (o,pi).
 
 % Example  - when you run the code for Gaussian ASF, x comes out to be [0,pi] and [0,0] for Sinc ASF respectively. 
-# End
+
 
