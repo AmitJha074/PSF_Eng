@@ -9,5 +9,6 @@ version: 1.0.0
 date-released: 2026-12-11
 type: software
 license: MIT
+doi: "10.5281/zenodo.25083419"
 repository-code: "https://github.com/AmitJha074/PSF_Eng"
 
